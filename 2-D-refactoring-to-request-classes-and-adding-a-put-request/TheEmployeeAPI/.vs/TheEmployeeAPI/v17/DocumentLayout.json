@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aymen\\Desktop\\C# training\\Building Apis\\TheEmployeeAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3676712E-5DA4-56AE-8367-098B53E343ED}|TheEmployeeAPI.csproj|c:\\users\\aymen\\desktop\\c# training\\building apis\\theemployeeapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3676712E-5DA4-56AE-8367-098B53E343ED}|TheEmployeeAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3676712E-5DA4-56AE-8367-098B53E343ED}|TheEmployeeAPI.csproj|c:\\users\\aymen\\desktop\\c# training\\building apis\\theemployeeapi\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3676712E-5DA4-56AE-8367-098B53E343ED}|TheEmployeeAPI.csproj|solutionrelative:employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EB263D8-BD01-4E5A-9AD4-12272EEEC89D}|..\\TheEmployeeAPI.Tests\\TheEmployeeAPI.Tests.csproj|c:\\users\\aymen\\desktop\\c# training\\building apis\\theemployeeapi.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EB263D8-BD01-4E5A-9AD4-12272EEEC89D}|..\\TheEmployeeAPI.Tests\\TheEmployeeAPI.Tests.csproj|c:\\users\\aymen\\desktop\\c# training\\building apis\\theemployeeapi.tests\\theemployeeapi.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3676712E-5DA4-56AE-8367-098B53E343ED}|TheEmployeeAPI.csproj|c:\\users\\aymen\\desktop\\c# training\\building apis\\theemployeeapi\\theemployeeapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{3676712E-5DA4-56AE-8367-098B53E343ED}|TheEmployeeAPI.csproj|solutionrelative:theemployeeapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3676712E-5DA4-56AE-8367-098B53E343ED}|TheEmployeeAPI.csproj|c:\\users\\aymen\\desktop\\c# training\\building apis\\theemployeeapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3676712E-5DA4-56AE-8367-098B53E343ED}|TheEmployeeAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3676712E-5DA4-56AE-8367-098B53E343ED}|TheEmployeeAPI.csproj|c:\\users\\aymen\\desktop\\c# training\\building apis\\theemployeeapi\\theemployeeapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3676712E-5DA4-56AE-8367-098B53E343ED}|TheEmployeeAPI.csproj|solutionrelative:theemployeeapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TheEmployeeAPI.Tests",
+              "DocumentMoniker": "C:\\Users\\aymen\\Desktop\\C# training\\Building Apis\\TheEmployeeAPI.Tests\\TheEmployeeAPI.Tests.csproj",
+              "RelativeDocumentMoniker": "..\\TheEmployeeAPI.Tests\\TheEmployeeAPI.Tests.csproj",
+              "ToolTip": "C:\\Users\\aymen\\Desktop\\C# training\\Building Apis\\TheEmployeeAPI.Tests\\TheEmployeeAPI.Tests.csproj",
+              "RelativeToolTip": "..\\TheEmployeeAPI.Tests\\TheEmployeeAPI.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-14T06:42:00.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\aymen\\Desktop\\C# training\\Building Apis\\TheEmployeeAPI.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "..\\TheEmployeeAPI.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\aymen\\Desktop\\C# training\\Building Apis\\TheEmployeeAPI.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "..\\TheEmployeeAPI.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T06:37:36.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TheEmployeeAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\aymen\\Desktop\\C# training\\Building Apis\\TheEmployeeAPI\\TheEmployeeAPI.csproj",
+              "RelativeDocumentMoniker": "TheEmployeeAPI.csproj",
+              "ToolTip": "C:\\Users\\aymen\\Desktop\\C# training\\Building Apis\\TheEmployeeAPI\\TheEmployeeAPI.csproj",
+              "RelativeToolTip": "TheEmployeeAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-11T16:59:38.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TheEmployeeAPI.http",
+              "DocumentMoniker": "C:\\Users\\aymen\\Desktop\\C# training\\Building Apis\\TheEmployeeAPI\\TheEmployeeAPI.http",
+              "RelativeDocumentMoniker": "TheEmployeeAPI.http",
+              "ToolTip": "C:\\Users\\aymen\\Desktop\\C# training\\Building Apis\\TheEmployeeAPI\\TheEmployeeAPI.http",
+              "RelativeToolTip": "TheEmployeeAPI.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-12-11T17:02:38.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\aymen\\Desktop\\C# training\\Building Apis\\TheEmployeeAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\aymen\\Desktop\\C# training\\Building Apis\\TheEmployeeAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-11T17:02:36.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\aymen\\Desktop\\C# training\\Building Apis\\TheEmployeeAPI\\Employee.cs",
+              "RelativeDocumentMoniker": "Employee.cs",
+              "ToolTip": "C:\\Users\\aymen\\Desktop\\C# training\\Building Apis\\TheEmployeeAPI\\Employee.cs",
+              "RelativeToolTip": "Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T17:00:01.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\aymen\\Desktop\\C# training\\Building Apis\\TheEmployeeAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\aymen\\Desktop\\C# training\\Building Apis\\TheEmployeeAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T16:04:57.853Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
